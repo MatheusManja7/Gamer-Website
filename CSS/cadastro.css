@@ -1,0 +1,142 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.cadastro{
+    background-image: url(../imagens/l.gif);
+    width: 100vw;
+    height: 90vh;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}    
+
+.box{
+   margin-top: 150px;
+   width: 70%;
+   height: 75%;
+   backdrop-filter: blur(10px);
+   display: flex;
+   align-items: center;
+   justify-content: space-evenly;
+   animation: pulse 1s infinite;
+   border-radius: 1%;
+}
+
+@keyframes pulse{
+    form {
+        box-shadow: 0px 0px 0px 0px #fff;
+    }
+
+    to {
+        box-shadow: 0px 0px 55px 10px rgb(252, 0, 118);
+    }
+}
+
+.img-box{
+    width: 40%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px 0 0 20px;
+}
+
+.img-box img{
+    height: 80%;
+
+}
+
+.form-box{
+    height: 90%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.form-box h2{
+    font-size: 28px;
+    color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+.form-box p{
+    font-size: 16px;
+    color: #ffffff;
+    font-weight: bold;
+    text-align: right;
+}
+
+.form-box p a{
+    text-decoration: none;
+    color: rgb(118, 0, 252);
+}
+
+.form-box form{
+    margin: 20px 0;
+}
+
+.form-box .input-group{
+    margin-bottom: 15px;
+}
+
+.form-box .input-group label{
+    color: rgb(255, 255, 255);
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.form-box .input-group input{
+    width: 150%;
+    height: 30px;
+    background-color: rgba(90, 0, 70, 0.651);
+    border-radius: 10px;
+    outline: none;
+    border: 2px solid transparent;
+    padding: 15px;
+    font-size: 15px;
+    color: #5c023d;
+    transition: all 0.4s ease;
+}
+
+.form-box .input-group input:focus{
+    border-color: rgb(118, 0, 252);
+}
+
+.botoes{
+    display: flex;
+    justify-content: space-evenly;
+}
+
+.form-box .input-group button{
+    width: 45%;
+    height: 35px;
+    background-color: rgb(118, 0, 252);
+    border-radius: 10px;
+    outline: none;
+    border: none;
+    margin-top: 15px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+@media(max-width: 930px){
+    .img-box{
+        display: none;
+    }
+    .form-box{
+        width: 100%;
+    }
+}
+
